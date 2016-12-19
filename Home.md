@@ -1,0 +1,1 @@
+![Yupik](https://ijd42w-ch3301.files.1drv.com/y3p4VxuL1UWueMPQPilTRnTSPRiH2WYMN6fScR5QrvEhWJ6xufDeN3Vlmluw3JYgK1tlpPL6oNs6jdP32dZ77EsHz2Ead623Z41rcqLrEqAuK7nMsGT1FqRbyNNhmFrsMxa3Z1XD_xoLB0qIaEKYlP2sdelHi2zauYNmcHcpSH0zdk/sublimetext3Config.png)Welcome to the MyConfig wiki!
